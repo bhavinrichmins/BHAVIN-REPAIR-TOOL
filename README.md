@@ -1,54 +1,154 @@
-# BHAVIN REPAIR TOOL
+# 🛠️ BHAVIN REPAIR TOOL
 
-**Windows Repair and Maintenance Utility**
+### Windows Repair • Maintenance • Troubleshooting
 
-BHAVIN REPAIR TOOL is a Windows desktop application intended to help users with Windows repair and maintenance tasks.
+**A Windows utility designed to make system maintenance and troubleshooting easier.**
 
-## Application Information
+[![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows&logoColor=white)](https://www.microsoft.com/windows)
+[![Version](https://img.shields.io/badge/Version-1.0.0-blue)](../../releases)
+[![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red)](LICENSE)
+[![Status](https://img.shields.io/badge/Status-Initial%20Release-success)](../../releases)
 
-| Detail | Information |
+---
+
+## 📌 About The Project
+
+**BHAVIN REPAIR TOOL** is a Windows desktop utility created to provide convenient access to system repair and maintenance operations.
+
+The project aims to simplify Windows troubleshooting through an easy-to-use application.
+
+Whether you are maintaining your computer or troubleshooting Windows issues, BHAVIN REPAIR TOOL provides a centralized place for its implemented utilities.
+
+## ✨ Key Highlights
+
+- 🖥️ Windows desktop application
+- 🔧 Windows repair and maintenance utility
+- ⚡ Convenient access to supported troubleshooting operations
+- 🛡️ Designed for Windows system maintenance
+- 👨‍💻 Simple application distribution
+- 📦 Portable EXE distribution
+
+> Note: The exact functions and compatibility depend on the capabilities of the published application build.
+
+## 📥 Download
+
+### Latest Version
+
+**BHAVIN REPAIR TOOL v1.0.0**
+
+Download the latest application from the GitHub Releases page.
+
+➡️ **[DOWNLOAD BHAVIN REPAIR TOOL](../../releases/latest)**
+
+### Installation Instructions
+
+1. Open the Releases page.
+2. Download `BHAVIN_REPAIR_TOOL.exe`.
+3. Save the downloaded file to your computer.
+4. Run the application.
+5. Approve administrator permissions only when required and after verifying that you trust the application.
+6. Follow the instructions displayed by the application.
+
+## 💻 System Requirements
+
+| Component | Requirement |
 |---|---|
-| Application | BHAVIN REPAIR TOOL |
-| Version | 1.0.0 |
-| Platform | Windows |
-| Distribution | Windows EXE |
-| Developer | BHAVIN |
+| Operating System | Windows 7 onwards (compatibility to be verified) |
+| Architecture | To be confirmed |
+| Application | BHAVIN_REPAIR_TOOL.exe |
+| Permissions | Administrator privileges for elevated operations |
+| Internet | Depends on the selected operation |
+| Storage | Depends on the application and its operations |
 
-## Download
+## 🚀 Getting Started
 
-Download the latest version from the [GitHub Releases](../../releases/latest) page.
+1. Download the latest release.
+2. Run the executable.
+3. Review the available tools.
+4. Select the operation you need.
+5. Read any confirmation prompts carefully.
+6. Allow the operation to complete.
 
-## Installation
 
-1. Download `BHAVIN_REPAIR_TOOL.exe` from Releases.
-2. Save it to your Windows computer.
-3. Run the application.
-4. Approve administrator permissions only when required and when you trust the application.
+## 🛡️ Safety & Important Information
 
-## System Requirements
+Some Windows repair and maintenance operations may modify system settings.
 
-- Windows 7 onwards (compatibility to be verified).
-- Administrator permissions for operations that require elevation.
-- Additional requirements depend on the implemented features.
+Before using the application:
 
-## Safety Notice
+- Create a backup of important files.
+- Create a Windows restore point where appropriate.
+- Review operations before executing them.
+- Do not interrupt ongoing repair processes without understanding the consequences.
+- Use administrator privileges only when necessary.
+- Download the executable from the official project release page.
 
-- Back up important data before performing system repair operations.
-- Review actions before applying Windows configuration changes.
-- Do not interrupt repair operations without understanding the consequences.
-- Download the application only from the official repository.
+**Important:** Always review the effect of a repair operation before applying it.
 
-## Source Code
+## 🔄 Updates & Releases
 
-The original editable source code is not currently included in this repository. It may be added in a future release.
+New releases may include:
 
-## Disclaimer
+- Improvements and bug fixes.
+- Application stability updates.
+- Additional maintenance utilities.
+- Performance improvements.
+- Compatibility improvements.
 
-This software is provided as-is, without warranty. Use it at your own risk. The developer is not responsible for data loss, system damage, or other issues arising from its use.
+Check the Releases page for available versions.
 
-## Developer
+## 🧑‍💻 Source Code
 
-**BHAVIN**
+The original editable source code is not currently included in this repository.
 
-GitHub: https://github.com/
+Source code and build instructions may be published in future updates.
 
+## 📋 Project Roadmap
+
+- [x] Initial EXE release prepared
+- [ ] Complete source-code publication
+- [ ] Application screenshots
+- [ ] Detailed feature documentation
+- [ ] Additional troubleshooting utilities
+- [ ] Future improvements and updates
+
+## ⚠️ Disclaimer
+
+BHAVIN REPAIR TOOL is provided "AS IS", without warranties of any kind.
+
+The developer is not responsible for data loss, system instability, or damages resulting from improper use of the application.
+
+Users are responsible for reviewing and understanding the operations they execute.
+
+This is an independent project and is not affiliated with or endorsed by Microsoft Corporation.
+
+## 👨‍💻 Developer
+
+**Developed by BHAVIN**
+
+GitHub: [Visit GitHub](https://github.com/)
+
+**Project:** BHAVIN REPAIR TOOL
+
+---
+
+### ⭐ Support the Project
+
+If you find BHAVIN REPAIR TOOL useful:
+
+- ⭐ Star this repository.
+- 🐛 Report bugs and issues.
+- 💡 Suggest improvements.
+- 📢 Share the project with others.
+
+**Thank you for supporting BHAVIN REPAIR TOOL!**
+
+---
+
+<p align="center">
+
+**© 2026 BHAVIN | BHAVIN REPAIR TOOL**
+
+*Built to make Windows maintenance easier.*
+
+</p>

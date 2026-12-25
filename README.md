@@ -34,16 +34,16 @@ Whether you are maintaining your computer or troubleshooting Windows issues, BHA
 
 ### Latest Version
 
-**BHAVIN REPAIR TOOL v1.0.0**
+**BHAVIN REPAIR TOOL v1.2.0**
 
 Download the latest application from the GitHub Releases page.
 
-➡️ **[DOWNLOAD BHAVIN REPAIR TOOL](../../releases/latest)**
+➡️ **[DOWNLOAD BHAVIN REPAIR TOOL + Antivirus scan ](../../releases/latest)**
 
 ### Installation Instructions
 
 1. Open the Releases page.
-2. Download `BHAVIN_REPAIR_TOOL.exe`.
+2. Download `BHAVIN_REPAIR_TOOL + Antivirus_Scan.exe.
 3. Save the downloaded file to your computer.
 4. Run the application.
 5. Approve administrator permissions only when required and after verifying that you trust the application.
@@ -55,7 +55,7 @@ Download the latest application from the GitHub Releases page.
 |---|---|
 | Operating System | Windows 7 onwards (compatibility to be verified) |
 | Architecture | To be confirmed |
-| Application | BHAVIN_REPAIR_TOOL.exe |
+| Application | BHAVIN REPAIR TOOL + Antivirus scan.exe |
 | Permissions | Administrator privileges for elevated operations |
 | Internet | Depends on the selected operation |
 | Storage | Depends on the application and its operations |
